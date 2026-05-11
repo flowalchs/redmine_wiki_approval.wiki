@@ -62,7 +62,7 @@ Start the approval workflow for the current draft.
 
 ---
 
-## In Approval and Macros
+### In Approval and Macros
 
 The page is in approval state and workflow macros are visible.
 
@@ -76,7 +76,7 @@ The page is in approval state and workflow macros are visible.
 
 ---
 
-## Grant Approval
+### Grant Approval
 
 An approver grants approval for the current step.
 
@@ -84,7 +84,7 @@ An approver grants approval for the current step.
 
 ---
 
-## Approved – Step 1
+### Approved – Step 1
 
 The first approval step has been successfully approved.
 
@@ -92,7 +92,7 @@ The first approval step has been successfully approved.
 
 ---
 
-## Released
+### Released
 
 All approval steps are completed and the page is released.
 
@@ -100,7 +100,7 @@ All approval steps are completed and the page is released.
 
 ---
 
-## My Page
+### My Page
 
 To streamline the wiki approval process, the **My Page** dashboard provides the following views:
 
@@ -111,7 +111,7 @@ To streamline the wiki approval process, the **My Page** dashboard provides the 
 
 ---
 
-## Publish Without Approval
+### Publish Without Approval
 
 Publish a wiki draft directly, without approval steps.
 
@@ -119,7 +119,7 @@ Publish a wiki draft directly, without approval steps.
 
 ---
 
-## History Page
+### History Page
 
 The wiki page history includes approval information and is implemented as a patch to the original wiki controller history.  
 It loads approval data only for the displayed history entries to ensure working paging, follows the original dev‑safe logic to remain compatible with future Redmine versions, and adds **four additional approval‑related columns** to the history view.
