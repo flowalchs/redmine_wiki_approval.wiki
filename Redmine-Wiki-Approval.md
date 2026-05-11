@@ -118,7 +118,7 @@ Publish a wiki draft directly, without approval steps.
 ### History Page
 
 The wiki page history includes approval information and is implemented as a patch to the original wiki controller history.  
-It loads approval data only for the displayed history entries to ensure working paging, follows the original dev‑safe logic to remain compatible with future Redmine versions, and adds **four additional approval‑related columns** to the history view.
+It loads approval data only for the displayed history entries to ensure working paging, follows the original dev‑safe logic to remain compatible with future Redmine versions, and adds **five additional approval‑related columns** to the history view.
 
 <img alt="History" src="https://github.com/user-attachments/assets/e6f8feeb-473c-49df-9fd4-e9be657a548c" />
 
