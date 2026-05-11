@@ -42,7 +42,7 @@ In addition, the following workflow features apply:
   - The content is stored temporarily **only in the edit view**
   - **No new wiki version is published**
 
-<img width="1017" height="695" alt="EditPage" src="https://github.com/user-attachments/assets/2fdf03ca-fad0-4258-a7e4-1cd47e401ef7" />
+<img alt="EditPage" src="https://github.com/user-attachments/assets/2fdf03ca-fad0-4258-a7e4-1cd47e401ef7" />
 
 ---
 
@@ -50,7 +50,7 @@ In addition, the following workflow features apply:
 
 A new draft version of the wiki page has been created.
 
-<img width="1152" height="399" alt="Draft" src="https://github.com/user-attachments/assets/2d6f1650-5f7c-489b-a6ef-99ae96f3df5e" />
+<img alt="Draft" src="https://github.com/user-attachments/assets/2d6f1650-5f7c-489b-a6ef-99ae96f3df5e" />
 
 ---
 
@@ -58,7 +58,7 @@ A new draft version of the wiki page has been created.
 
 Start the approval workflow for the current draft.
 
-<img width="1148" height="439" alt="StartApproval" src="https://github.com/user-attachments/assets/13b0f31e-5cea-44df-ae9c-f6b9c59af682" />
+<img alt="StartApproval" src="https://github.com/user-attachments/assets/13b0f31e-5cea-44df-ae9c-f6b9c59af682" />
 
 ---
 
@@ -80,7 +80,7 @@ The page is in approval state and workflow macros are visible.
 
 An approver grants approval for the current step.
 
-<img width="1152" height="410" alt="GrantApproval" src="https://github.com/user-attachments/assets/bd26ea3b-a358-4c3e-98fc-3dc497b39037" />
+<img alt="GrantApproval" src="https://github.com/user-attachments/assets/bd26ea3b-a358-4c3e-98fc-3dc497b39037" />
 
 ---
 
@@ -88,7 +88,7 @@ An approver grants approval for the current step.
 
 The first approval step has been successfully approved.
 
-<img width="1152" height="449" alt="ApprovedStep1" src="https://github.com/user-attachments/assets/be44a9e7-6762-42d0-948c-014397ca2dce" />
+<img alt="ApprovedStep1" src="https://github.com/user-attachments/assets/be44a9e7-6762-42d0-948c-014397ca2dce" />
 
 ---
 
@@ -96,7 +96,7 @@ The first approval step has been successfully approved.
 
 All approval steps are completed and the page is released.
 
-<img width="1153" height="491" alt="Released" src="https://github.com/user-attachments/assets/2e45a5cb-298d-4045-b96f-ece2bd4a7aa4" />
+<img alt="Released" src="https://github.com/user-attachments/assets/2e45a5cb-298d-4045-b96f-ece2bd4a7aa4" />
 
 ---
 
@@ -107,7 +107,7 @@ To streamline the wiki approval process, the **My Page** dashboard provides the 
 - **My Wiki Drafts**  – A personal overview of all wiki pages you have created or edited that are currently in an unreleased/draft state.
 - **Wiki Approval Queue** – A dedicated task list showing all wiki pages awaiting your specific approval. 
 
-<img width="1125" height="585" alt="MyPage" src="https://github.com/user-attachments/assets/467142b3-f613-4c15-b82a-c662a4f0d674" />
+<img alt="MyPage" src="https://github.com/user-attachments/assets/467142b3-f613-4c15-b82a-c662a4f0d674" />
 
 ---
 
@@ -115,7 +115,7 @@ To streamline the wiki approval process, the **My Page** dashboard provides the 
 
 Publish a wiki draft directly, without approval steps.
 
-<img width="1101" height="495" alt="Publish" src="https://github.com/user-attachments/assets/b928204f-46e5-4ad8-a90d-97e7fc602a38" />
+<img alt="Publish" src="https://github.com/user-attachments/assets/b928204f-46e5-4ad8-a90d-97e7fc602a38" />
 
 ---
 
