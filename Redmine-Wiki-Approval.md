@@ -1,8 +1,4 @@
 Welcome to the redmine_wiki_approval wiki!
-# Redmine Wiki Approval
-
-This plugin adds an approval workflow to Redmine wiki pages.
-Teams can review, approve and track wiki changes directly.
 
 ---
 
