@@ -32,7 +32,7 @@ Available Settings:
   - **Approval workflow for next version**  
     Once enabled, approval will also be required for future versions of the page.
 
-<img alt="PluginSettings" src="https://github.com/user-attachments/assets/8d7478f8-ace3-464a-8295-504b13a62b05" />
+<img alt="PluginSettings" src="https://github.com/user-attachments/assets/98db2d36-72de-45a2-b66b-a31e26864aad" />
 
 ---
 
@@ -42,7 +42,7 @@ Configure the approval workflow at project level.
 Global defaults are defined by the administrator.  
 Project-specific settings are only available if they are explicitly enabled at global level.
 
-<img alt="ProjectSettings" src="https://github.com/user-attachments/assets/3cd09cc0-4a49-4622-a2cf-9069673f09dc" />
+<img alt="ProjectSettings" src="https://github.com/user-attachments/assets/797c6dfe-b3bd-4109-898d-8462611ac8ad" />
 
 ---
 
