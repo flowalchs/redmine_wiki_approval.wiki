@@ -1,12 +1,48 @@
 # Screenshots
 
+## Plugin Settings
+
+The plugin provides global settings that control how the wiki approval workflow behaves.  
+Most options support three modes:
+
+- **Yes** – Enabled globally for all projects  
+- **No** – Disabled globally  
+- **Project** – Can be configured individually per project
+
+If a setting is configured as **Project**, it can be overridden in the project settings
+
+Available Settings:
+
+- **Wiki comment required**  
+  Requires users to enter a comment when editing or saving wiki pages.
+- **Wiki Content Drafts enabled**  
+  Enables saving draft content while editing wiki pages, allowing users to store intermediate changes before publishing.
+- **Enable per-project sidebar approval settings**  
+  Allows each project to define its own sidebar approval status configuration.
+  - **Default sidebar approval statuses**  
+    Defines which approval states are shown in the sidebar.  
+    This is a **multi-select field** (not Yes/No/Project).  
+    The selected statuses are used globally unless project-specific settings are enabled.
+- **Wiki draft/publish enabled**  
+  Enables draft and publish functionality for wiki pages.
+- **Wiki approval enabled**  
+  Enables the approval workflow for wiki content.
+  - **Approval required**  
+    Requires approval before content can be published.
+  - **Approval workflow for next version**  
+    Once enabled, approval will also be required for future versions of the page.
+
+<img alt="PluginSettings" src="https://github.com/user-attachments/assets/8d7478f8-ace3-464a-8295-504b13a62b05" />
+
+---
+
 ## Project Settings
 
 Configure the approval workflow at project level.  
 Global defaults are defined by the administrator.  
 Project-specific settings are only available if they are explicitly enabled at global level.
 
-<img alt="ProjectSettings" src="https://github.com/user-attachments/assets/a6481e6b-0044-4e60-bb4e-d178bfea10bd" />
+<img alt="ProjectSettings" src="https://github.com/user-attachments/assets/3cd09cc0-4a49-4622-a2cf-9069673f09dc" />
 
 ---
 
