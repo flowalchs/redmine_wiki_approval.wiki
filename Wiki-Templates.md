@@ -4,7 +4,7 @@ Wiki Templates allow you to predefine reusable content for new wiki pages. Templ
 
 ### Enabling Templates
 
-Templates can be enabled globally in the plugin settings and individually per project. In the project settings, each template type can be toggled on or off independently:
+Templates can be enabled globally in the plugin settings and individually per project. In the project settings, each template type can be toggled on or off independently. If no type is selected, the template feature is disabled.
 
 | Type       | Description                                              |
 | ---------- | -------------------------------------------------------- |
