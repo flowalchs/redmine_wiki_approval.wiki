@@ -77,20 +77,6 @@ Start the approval workflow for the current draft.
 
 ---
 
-## In Approval and Macros
-
-The page is in approval state and workflow macros are visible.
-
-- `{{rwa_status}}` Displays the current approval status as a visual badge.
-- `{{rwa_revision}}` Shows the currently approved wiki revision number.
-- `{{rwa_updated_at(relative)}}` Displays the last workflow update as relative time (e.g. *about 1 minute ago*).
-- `{{rwa_diff}}` Provides a diff link between the current wiki version and the last approved version.
-- `{{rwa_users}}` Lists all users involved in the approval workflow.
-
-<img alt="InApproval" src="https://github.com/user-attachments/assets/f0decdd2-e4b1-4105-bf7a-0d74983f52ef" />
-
----
-
 ## Grant Approval
 
 An approver grants approval for the current step.
@@ -115,6 +101,28 @@ All approval steps are completed and the page is released.
 
 ---
 
+## Publish Without Approval
+
+Publish a wiki draft directly, without approval steps.
+
+<img alt="Publish" src="https://github.com/user-attachments/assets/b928204f-46e5-4ad8-a90d-97e7fc602a38" />
+
+---
+
+## In Approval and Macros
+
+The page is in approval state and workflow macros are visible.
+
+- `{{rwa_status}}` Displays the current approval status as a visual badge.
+- `{{rwa_revision}}` Shows the currently approved wiki revision number.
+- `{{rwa_updated_at(relative)}}` Displays the last workflow update as relative time (e.g. *about 1 minute ago*).
+- `{{rwa_diff}}` Provides a diff link between the current wiki version and the last approved version.
+- `{{rwa_users}}` Lists all users involved in the approval workflow.
+
+<img alt="InApproval" src="https://github.com/user-attachments/assets/f0decdd2-e4b1-4105-bf7a-0d74983f52ef" />
+
+---
+
 ## My Page
 
 To streamline the wiki approval process, the **My Page** dashboard provides the following views:
@@ -126,14 +134,6 @@ To streamline the wiki approval process, the **My Page** dashboard provides the 
 
 ---
 
-## Publish Without Approval
-
-Publish a wiki draft directly, without approval steps.
-
-<img alt="Publish" src="https://github.com/user-attachments/assets/b928204f-46e5-4ad8-a90d-97e7fc602a38" />
-
----
-
 ## History Page
 
 The wiki page history includes approval information and is implemented as a patch to the original wiki controller history.  
@@ -141,3 +141,10 @@ It loads approval data only for the displayed history entries to ensure working 
 
 <img alt="History" src="https://github.com/user-attachments/assets/e6f8feeb-473c-49df-9fd4-e9be657a548c" />
 
+---
+
+## Wiki Templates
+
+Define reusable wiki page templates stored as regular wiki pages, organized by global scope, project, or role. When creating a new page, users are offered matching templates as a starting point based on their project and role context.
+
+More info: [Wiki Templates](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Templates)
