@@ -148,3 +148,7 @@ It loads approval data only for the displayed history entries to ensure working 
 Define reusable wiki page templates stored as regular wiki pages, organized by global scope, project, or role. When creating a new page, users are offered matching templates as a starting point based on their project and role context.
 
 More info: [Wiki Templates](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Templates)
+
+<img height="570" alt="Template Page Structure" src="https://github.com/user-attachments/assets/d4e9f4e4-d732-40d6-b69a-50352e6664ec" />
+
+<img height="559" alt="New Wiki Page" src="https://github.com/user-attachments/assets/f013e0ce-dc51-4266-9820-40b8131c7757" />
