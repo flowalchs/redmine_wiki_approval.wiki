@@ -54,7 +54,7 @@ When creating a new wiki page, a dropdown appears listing all available template
 
 ### Screenshots
 
-<img height="570" alt="Template Page Structure" src="https://github.com/user-attachments/assets/d4e9f4e4-d732-40d6-b69a-50352e6664ec" />
+<img alt="Template Page Structure" src="https://github.com/user-attachments/assets/d4e9f4e4-d732-40d6-b69a-50352e6664ec" />
 
-<img height="559" alt="New Wiki Page" src="https://github.com/user-attachments/assets/f013e0ce-dc51-4266-9820-40b8131c7757" />
+<img alt="New Wiki Page" src="https://github.com/user-attachments/assets/f013e0ce-dc51-4266-9820-40b8131c7757" />
 
