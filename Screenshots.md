@@ -23,6 +23,10 @@ Available Settings:
     Defines which approval states are shown in the sidebar.  
     This is a **multi-select field** (not Yes/No/Project).  
     The selected statuses are used globally unless project-specific settings are enabled.
+- [**Wiki Template Scope**](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Templates)  
+  Defines which template types are active. This is a **multi-select field** (global, projects, roles).  
+  If nothing is selected, the wiki template feature is disabled.  
+  Can be overridden per project to enable or restrict specific template types independently.
 - **Wiki draft/publish enabled**  
   Enables draft and publish functionality for wiki pages.
 - **Wiki approval enabled**  
@@ -32,7 +36,7 @@ Available Settings:
   - **Approval workflow for next version**  
     Once enabled, approval will also be required for future versions of the page.
 
-<img alt="PluginSettings" src="https://github.com/user-attachments/assets/98db2d36-72de-45a2-b66b-a31e26864aad" />
+<img alt="PluginSettings" src="https://github.com/user-attachments/assets/b4d24f80-9fe6-40a0-803b-71084c5198ce" />
 
 ---
 
@@ -42,7 +46,7 @@ Configure the approval workflow at project level.
 Global defaults are defined by the administrator.  
 Project-specific settings are only available if they are explicitly enabled at global level.
 
-<img alt="ProjectSettings" src="https://github.com/user-attachments/assets/797c6dfe-b3bd-4109-898d-8462611ac8ad" />
+<img alt="ProjectSettings" src="https://github.com/user-attachments/assets/c56260dd-de3a-4fe1-91cb-a5ab6ca650dd" />
 
 ---
 
@@ -149,6 +153,6 @@ Define reusable wiki page templates stored as regular wiki pages, organized by g
 
 More info: [Wiki Templates](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Templates)
 
-<img height="570" alt="Template Page Structure" src="https://github.com/user-attachments/assets/d4e9f4e4-d732-40d6-b69a-50352e6664ec" />
+<img alt="Template Page Structure" src="https://github.com/user-attachments/assets/d4e9f4e4-d732-40d6-b69a-50352e6664ec" />
 
-<img height="559" alt="New Wiki Page" src="https://github.com/user-attachments/assets/f013e0ce-dc51-4266-9820-40b8131c7757" />
+<img alt="New Wiki Page" src="https://github.com/user-attachments/assets/f013e0ce-dc51-4266-9820-40b8131c7757" />
