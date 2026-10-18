@@ -103,4 +103,4 @@ GET /wiki_approval.json?set_filter=1&f[]=status&op[status]==&v[status][]=pending
 
 ### Screenshots
 
-<!-- add screenshots -->
+<img alt="image" src="https://github.com/user-attachments/assets/2c1ddf06-c125-437c-96cd-c1126eccc630" />
