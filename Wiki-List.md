@@ -1,4 +1,4 @@
-## 📑 Wiki List
+## Wiki List
 
 The Wiki List provides a filterable, sortable overview of wiki pages across all projects with the `Wiki Approval` module enabled. It is based on the standard Redmine query system — known from the issue list — and shows each page together with its approval workflow state.
 
