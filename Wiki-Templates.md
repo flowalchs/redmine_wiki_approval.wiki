@@ -1,4 +1,4 @@
-## 📋 Wiki Templates
+## Wiki Templates
 
 Wiki Templates allow you to predefine reusable content for new wiki pages. Templates are stored as regular wiki pages and benefit from the standard wiki editing experience as well as the approval workflow of this plugin.
 
