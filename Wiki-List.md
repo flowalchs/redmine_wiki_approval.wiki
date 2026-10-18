@@ -88,6 +88,7 @@ Only pages of projects in which the user has the **View wiki pages** permission 
 ### REST API
 
 The list is also available via the REST API and supports the same filters, sorting and paging parameters as the issue API (`offset`, `limit`, `query_id`, `sort`, filter parameters).
+[API docs](https://flowalchs.github.io/redmine_wiki_approval/)
 
 ```
 GET /wiki_approval.json
