@@ -35,8 +35,14 @@ Available Settings:
     Requires approval before content can be published.
   - **Approval workflow for next version**  
     Once enabled, approval will also be required for future versions of the page.
+- [**Show wiki list in**](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-List)  
+  Defines where the wiki list is linked: top menu, application menu and/or project wiki sidebar.
+- **Wiki approval list defaults**  
+  Default columns and a default public query used when opening the wiki list.
 
 <img alt="PluginSettings" src="https://github.com/user-attachments/assets/b4d24f80-9fe6-40a0-803b-71084c5198ce" />
+
+<img alt="PluginSettings2" src="https://github.com/user-attachments/assets/dac8ce24-80c7-4a08-b36b-d0970b7db10c" />
 
 ---
 
@@ -156,3 +162,13 @@ More info: [Wiki Templates](https://github.com/flowalchs/redmine_wiki_approval/w
 <img alt="Template Page Structure" src="https://github.com/user-attachments/assets/d4e9f4e4-d732-40d6-b69a-50352e6664ec" />
 
 <img alt="New Wiki Page" src="https://github.com/user-attachments/assets/f013e0ce-dc51-4266-9820-40b8131c7757" />
+
+---
+
+## Wiki List
+
+A filterable, sortable overview of all wiki pages including their approval workflow status — based on the standard Redmine query system, like the issue list. Results can be grouped, saved as private or public queries, and are also available via the REST API.
+
+More info: [Wiki List](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-List)
+
+<img alt="image" src="https://github.com/user-attachments/assets/2c1ddf06-c125-437c-96cd-c1126eccc630" />
