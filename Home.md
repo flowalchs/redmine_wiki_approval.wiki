@@ -21,3 +21,4 @@ Please use the GitHub [issue](https://github.com/flowalchs/redmine_wiki_approval
 - [Screenshots](https://github.com/flowalchs/redmine_wiki_approval/wiki/Screenshots)
 - [Wiki Templates](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Templates)
 - [Wiki List](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-List)
+- [Wiki Comments](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Comments)
