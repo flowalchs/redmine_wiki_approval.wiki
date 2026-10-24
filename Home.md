@@ -18,7 +18,12 @@ Please use the GitHub [issue](https://github.com/flowalchs/redmine_wiki_approval
 
 ## Dokumentation
 
-- [Screenshots](https://github.com/flowalchs/redmine_wiki_approval/wiki/Screenshots)
+- [Settings](https://github.com/flowalchs/redmine_wiki_approval/wiki/Settings)
+- [Page Edit and Drafts](https://github.com/flowalchs/redmine_wiki_approval/wiki/Page-Edit)
+- [Approval Workflow](https://github.com/flowalchs/redmine_wiki_approval/wiki/Approval-Workflow)
+- [Macros](https://github.com/flowalchs/redmine_wiki_approval/wiki/Macros)
+- [My Page](https://github.com/flowalchs/redmine_wiki_approval/wiki/My-Page)
+- [History Page](https://github.com/flowalchs/redmine_wiki_approval/wiki/History)
 - [Wiki Templates](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Templates)
 - [Wiki List](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-List)
 - [Wiki Comments](https://github.com/flowalchs/redmine_wiki_approval/wiki/Wiki-Comments)
