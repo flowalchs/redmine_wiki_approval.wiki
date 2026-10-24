@@ -127,18 +127,6 @@ The administrator enables them in **Administration → Settings → Email notifi
 
 <img alt="Permissions" src="images/wiki-comments/10-permissions.png" />
 
-### Text Editing
-
-The comment fields behave like the notes of an issue and use what your Redmine version provides:
-
-| Redmine | Continue lists with Enter | Indent selected lines with Tab / Shift+Tab | Paste tables |
-| ------- | ------------------------- | ------------------------------------------ | ------------ |
-| 6.0     | –                         | –                                          | –            |
-| 6.1     | ✓                         | –                                          | –            |
-| 7.0     | ✓                         | ✓                                          | ✓            |
-
-> Tab indents only when text is selected (Markdown). Without a selection, Tab moves to the next field as usual.
-
 ### REST API
 
 Comments can be read, added, changed, resolved and deleted via the REST API.
