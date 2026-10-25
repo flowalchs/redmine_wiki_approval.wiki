@@ -1,6 +1,6 @@
 ## Wiki List
 
-The Wiki List provides a filterable, sortable overview of wiki pages across all projects with the `Wiki Approval` module enabled. It is based on the standard Redmine query system — known from the issue list — and shows each page together with its approval workflow state.
+The Wiki List provides a filterable, sortable overview of wiki pages across all projects in which you have the **View wiki pages** permission — no matter if the `Wiki Approval` module is enabled in the project. It is based on the standard Redmine query system — known from the issue list — and shows each page together with its approval workflow state.
 
 ### Accessing the List
 
@@ -12,7 +12,7 @@ The list is available globally and per project:
 | `Application menu`     | Global list, shown in the menu on project-independent pages     |
 | `Project wiki sidebar` | Link **Wiki list** in the wiki sidebar, scoped to the project   |
 
-Each entry point can be toggled in the plugin settings under **Show wiki list in**. Menu entries are only shown to users with the **View wiki pages** permission in at least one project with the `Wiki Approval` module enabled.
+Each entry point can be toggled in the plugin settings under **Show wiki list in**. Menu entries are shown to users with the **View wiki pages** permission in at least one project. The link in the wiki sidebar is shown in every project.
 
 In a project, the list includes the pages of the project and its subprojects.
 
@@ -83,7 +83,7 @@ Project, Title, Parent page, Version, Revision, Updated, Status, Workflow starte
 
 ### Permissions
 
-Only pages of projects in which the user has the **View wiki pages** permission are listed. Filter values for users and groups are limited to members of these projects.
+Only pages of projects in which the user has the **View wiki pages** permission are listed — the `Wiki Approval` module does not have to be enabled. Pages of projects without the module have no approval workflow, the workflow columns stay empty. Filter values for users and groups are limited to members of these projects.
 
 ### REST API
 
